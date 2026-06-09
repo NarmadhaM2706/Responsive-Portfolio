@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Narmadha M</h1>
+    <p>IT Student | Web Developer | Problem Solver</p>
+
+    <nav>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <button id="theme-btn">Toggle Theme</button>
+</header>
+
+<main class="grid-container">
+
+    <section id="about" class="card">
+        <h2>About Me</h2>
+        <p>
+            Passionate IT student interested in Web Development,
+            Java, Python, DSA and Problem Solving.
+        </p>
+    </section>
+
+    <section id="skills" class="card">
+        <h2>Skills</h2>
+
+        <div class="skills">
+            <span>C</span>
+            <span>C++</span>
+            <span>Java</span>
+            <span>Python</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+        </div>
+    </section>
+
+    <section id="projects" class="card">
+        <h2>Projects</h2>
+
+        <article>
+            <h3>Responsive Landing Page</h3>
+            <p>Built using HTML, CSS and JavaScript.</p>
+        </article>
+
+        <article>
+            <h3>Portfolio Website</h3>
+            <p>Created with Semantic HTML5 and Responsive CSS.</p>
+        </article>
+    </section>
+
+    <section id="contact" class="card">
+        <h2>Contact</h2>
+
+        <form>
+            <input type="text" placeholder="Enter Name" required>
+            <input type="email" placeholder="Enter Email" required>
+            <textarea rows="5" placeholder="Your Message"></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Narmadha M</p>
+</footer>
+
+<script>
+const btn = document.getElementById("theme-btn");
+
+btn.addEventListener("click", () => {
+    document.body.classList.toggle("dark-mode");
+});
+</script>
+
+</body>
+</html>
